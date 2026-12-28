@@ -1,2 +1,4 @@
 # vee-ro-ni-ca
-hi vee
+pls interact
+c+h freely
+what is this
